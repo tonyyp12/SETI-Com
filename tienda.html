@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abarrotes, Desayunos y Papelería | SETI</title>
+    
+    <!-- Google Fonts y Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Enlace al mismo archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navegación -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html"><img src="logo-tienda.png" alt="SETI Tienda y Multiservicios"></a>
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="nav-item">Volver a Internet</a>
+                    <a href="#cafeteria" class="nav-item">Cafetería y Desayunos</a>
+                    <a href="#papeleria" class="nav-item">Papelería y Juguetería</a>
+                    <a href="#abarrotes" class="nav-item">Abarrotes</a>
+                </div>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section para la Tienda con IMAGEN DE FONDO REEMPLAZABLE -->
+    <!-- NOTA: Cambia 'fondo-tienda.jpg' por la imagen a reemplazar -->
+    <section class="hero" style="padding: 140px 0 80px; background-image: linear-gradient(rgba(10, 37, 64, 0.8), rgba(0, 102, 204, 0.7)), url('fondotienda.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <div class="container fade-in">
+            <h1>SETI Abarrotes, Desayunos y Cafetería</h1>
+            <p>Más que internet: disfruta de nuestros desayunos, surte tu lista escolar, imprime tus recuerdos y encuentra todo lo que necesitas en tu día a día.</p>
+        </div>
+    </section>
+
+    <!-- Sección: Cafetería y Desayunos -->
+    <section id="cafeteria" class="about">
+        <div class="container">
+            <h2 class="section-title fade-in">Cafetería y Desayunos</h2>
+            <p class="fade-in">Empieza tu día con energía. Preparamos desayunos deliciosos, café fresco y antojitos para que disfrutes o te lleves a casa.</p>
+            
+            <!-- Carrusel de Cafetería -->
+            <div class="carousel-container fade-in">
+                <div class="carousel-track" id="track-cafeteria">
+                    
+                    <!-- Slide 1: PROMOCIÓN 1 (CLICKEABLE A WHATSAPP) -->
+                    <!-- Cambia 'promo1.jpg' por la imagen a reemplazar -->
+                    <div class="carousel-slide" onclick="window.open('https://wa.me/529992384648?text=Hola,%20me%20gustaría%20pedir%20información%20sobre%20la%20Promoción%201%20de%20desayunos', '_blank')" style="background-image: url('promo1.jpg'); background-color: #FFE8D6; cursor: pointer; position: relative;">
+                        <div class="carousel-content">
+                            <span style="background: var(--primary-orange); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: bold; margin-bottom: 10px; display: inline-block; animation: pulse 2s infinite;">🔥 Promoción</span>
+                            <h3>Paquete Mañanero</h3>
+                            <p style="margin-bottom: 15px;">Toca esta imagen para pedir información por WhatsApp</p>
+                            <span class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;"><i class="fab fa-whatsapp"></i> Pedir Info</span>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <!-- Cambia 'foto-cafe.jpg' por la imagen a reemplazar -->
+                    <div class="carousel-slide" style="background-image: url('foto-cafe.jpg'); background-color: #E2E8F0;">
+                        <div class="carousel-content">
+                            <i class="fas fa-coffee" style="font-size: 3rem; color: var(--primary-orange); margin-bottom: 1rem;"></i>
+                            <h3>Café y Pan Dulce</h3>
+                            <p>¡El combo perfecto para iniciar la mañana!</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('track-cafeteria', -1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" onclick="moveCarousel('track-cafeteria', 1)"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Papelería, Impresiones y Fotos -->
+        <!-- Sección: Papelería, Impresiones y Fotos -->
+    <section id="papeleria">
+        <div class="container">
+            <h2 class="section-title fade-in">Papelería, Impresiones y Diseño</h2>
+            
+            <!-- TARJETAS CLICKABLES -->
+            <div class="services-grid" style="margin-bottom: 3rem;">
+                <!-- Tarjeta 1 -->
+                <div class="service-card fade-in" onclick="openModal('impresiones')">
+                    <i class="fas fa-print service-icon"></i>
+                    <h3>Copias e Impresiones</h3>
+                    <p>Impresiones a color y blanco/negro de alta calidad, escaneos y engargolados. <strong>(Toca para ver más)</strong></p>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="service-card fade-in" onclick="openModal('fotos')">
+                    <i class="fas fa-id-badge service-icon"></i>
+                    <h3>Fotos Infantiles</h3>
+                    <p>Fotografías tamaño infantil, credencial y pasaporte con retoque. <strong>(Toca para ver más)</strong></p>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="service-card fade-in" onclick="openModal('invitaciones')">
+                    <i class="fas fa-envelope-open-text service-icon"></i>
+                    <h3>Invitaciones</h3>
+                    <p>Diseño y edición de invitaciones para bodas, XV años y más. <strong>(Toca para ver más)</strong></p>
+                </div>
+                <!-- Tarjeta 4 -->
+                <div class="service-card fade-in" onclick="openModal('utiles')">
+                    <i class="fas fa-pencil-ruler service-icon"></i>
+                    <h3>Útiles Escolares</h3>
+                    <p>Surtimos tu lista escolar. Libretas, colores, cartulinas y todo para la escuela. <strong>(Toca para ver más)</strong></p>
+                </div>
+            </div>
+
+            <!-- Carrusel de Papelería y Accesorios -->
+            <div class="carousel-container fade-in">
+                <div class="carousel-track" id="track-papeleria">
+                    <div class="carousel-slide" style="background-image: url('foto-juguetes.jpg'); background-color: #D6E8FF;">
+                        <div class="carousel-content">
+                            <i class="fas fa-gift" style="font-size: 3rem; color: var(--secondary-blue); margin-bottom: 1rem;"></i>
+                            <h3>Nuevos Juguetes</h3>
+                            <p>Encuentra el regalo perfecto para los más pequeños.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: url('foto-accesorios.jpg'); background-color: #FFF3D6;">
+                        <div class="carousel-content">
+                            <i class="fas fa-headphones" style="font-size: 3rem; color: var(--secondary-blue); margin-bottom: 1rem;"></i>
+                            <h3>Accesorios para Celular</h3>
+                            <p>Cargadores, audífonos, fundas y más.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" onclick="moveCarousel('track-papeleria', -1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" onclick="moveCarousel('track-papeleria', 1)"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         MODAL EMERGENTE DE SERVICIOS
+         ========================================= -->
+    <div id="serviceModal" class="modal-overlay">
+        <div class="modal-content">
+            <!-- La tachita para cerrar -->
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <!-- Imagen del servicio -->
+            <img id="modalImage" src="" alt="Servicio SETI">
+            <!-- Textos dinámicos -->
+            <h3 id="modalTitle">Título del Servicio</h3>
+            <p id="modalDesc">Descripción completa del servicio.</p>
+            <!-- Botón de WhatsApp interactivo -->
+            <a id="modalBtn" href="#" target="_blank" class="btn btn-primary w-100">
+                <i class="fab fa-whatsapp"></i> Preguntar por este servicio
+            </a>
+        </div>
+    </div>
+
+
+    <!-- Sección: Abarrotes -->
+        <!-- Sección: Abarrotes -->
+    <section id="abarrotes" style="background-color: var(--bg-light);">
+        <div class="container fade-in" style="text-align: center;">
+            <h2 class="section-title">Abarrotes SETI</h2>
+            <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2.5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Todo lo que necesitas para tu despensa rápida, bebidas frías, botanas y productos de limpieza.
+            </p>
+            
+            <!-- Caja central de Visítanos -->
+            <div style="background: var(--primary-blue); color: white; padding: 3rem 2rem; border-radius: 12px; max-width: 600px; margin: 0 auto; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                <i class="fas fa-store" style="font-size: 4rem; color: var(--primary-orange); margin-bottom: 1rem;"></i>
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">¡Visítanos!</h3>
+                <p style="margin-bottom: 2rem; font-size: 1.1rem; color: #E2E8F0;">
+                    Ven a conocer nuestro surtido en tienda. Estamos en la misma ubicación que tu proveedor de internet favorito.
+                </p>
+                <a href="https://wa.me/529992384648?text=Hola,%20quisiera%20saber%20si%20tienen%20disponible..." target="_blank" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 28px;">
+                    <i class="fab fa-whatsapp"></i> Preguntar por un producto
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer (Sin mapa) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo-tienda.png" alt="SETI Abarrotes y Multiservicios">
+                </div>
+                <p class="footer-tagline">"Conectando comunidades y facilitando tu día a día"</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61574977927373" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/529992384648" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 SETI Comunicaciones y Abarrotes. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script General -->
+    <script src="script.js"></script>
+</body>
+</html>
